@@ -4,7 +4,8 @@
   --bs-primary: #fff;
   --bs-secondary: #f1dec4;
   --btn-primary: #677e61;
-  --btn-secondary: #--font-title: "Crimson Text", sans-serif;
+  --btn-secondary: #f1dec4;
+  --font-title: "Crimson Text", sans-serif;
   --text-color: #1f2a17;
 }
 
@@ -741,4 +742,669 @@ body {
   transform-origin: center;
   z-index: 100;
   pointer-events: none;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - EYA'S MATCHA
+========================================= */
+
+/* GLOBAL RESPONSIVENESS */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+section {
+  max-width: 100%;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+#hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  max-height: 1000px;
+  overflow: hidden;
+  isolation: isolate;
+
+  background-image: url("../img/1.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+#hero::before {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+
+  background-position: center;
+  background-size: 100% 100%;
+}
+
+#hero .content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+#hero .rail {
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   CENTER LOGO
+========================================= */
+
+.brand-logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(90%, 650px);
+  max-width: 650px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: clamp(0px, 1vw, 10px);
+
+  z-index: 50;
+  pointer-events: none;
+}
+
+.brand-script {
+  font-size: clamp(55px, 9vw, 115px);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.brand-serif {
+  font-size: clamp(48px, 8vw, 100px);
+  letter-spacing: clamp(1px, 0.3vw, 3px);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* =========================================
+   LOGO DECORATIONS
+========================================= */
+
+.matcha-decoration {
+  position: absolute;
+  width: clamp(90px, 15vw, 200px);
+  height: auto;
+
+  top: 20%;
+  right: -18%;
+
+  transform: translateY(-50%);
+  z-index: 100;
+}
+
+.ribbon-decoration {
+  position: absolute;
+  width: clamp(75px, 11vw, 150px);
+  height: auto;
+
+  top: -55%;
+  left: 50%;
+
+  transform: translateX(-50%);
+  z-index: 100;
+}
+
+.logo-pro-decoration {
+  position: absolute;
+  width: clamp(100px, 15vw, 200px);
+  height: auto;
+
+  top: -35%;
+  left: -20%;
+
+  transform: rotate(-25deg);
+  transform-origin: center;
+  z-index: 100;
+}
+
+/* =========================================
+   MENU SECTION
+========================================= */
+
+.menu {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+
+  padding: 70px 0 100px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      rgba(241, 224, 200, 0.35),
+      rgba(241, 224, 200, 0.35)
+    ),
+    url("../img/menu-bg.jpg") center / cover no-repeat;
+}
+
+.menu .container-fluid {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+
+  padding-left: clamp(12px, 3vw, 40px);
+  padding-right: clamp(12px, 3vw, 40px);
+}
+
+/* MENU ROWS */
+
+.races {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+
+  gap: 20px;
+
+  overflow-x: auto;
+  overflow-y: visible;
+
+  padding: 30px 10px 40px;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.races::-webkit-scrollbar {
+  display: none;
+}
+
+/* MENU CARDS */
+
+.tiltcard {
+  flex: 0 0 345px;
+
+  width: 345px;
+  max-width: 85vw;
+
+  min-height: 230px;
+  height: auto;
+
+  margin: 10px 0;
+
+  border-radius: 12px;
+}
+
+.tiltcard .more {
+  min-height: 230px;
+  padding: 16px !important;
+}
+
+.tiltcard .img {
+  width: 100%;
+  height: 150px;
+}
+
+.tiltcard .img img {
+  width: 100%;
+  max-width: 110px;
+  height: 110px;
+  object-fit: contain;
+}
+
+.tiltcard h3 {
+  font-size: clamp(16px, 1.5vw, 20px) !important;
+}
+
+.tiltcard p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.tiltcard .foot {
+  gap: 10px;
+}
+
+.tiltcard .btn {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   FLOATING MENU BUTTON
+========================================= */
+
+.floating-btn {
+  right: clamp(12px, 3vw, 24px);
+  bottom: clamp(12px, 3vw, 24px);
+
+  padding: 12px 24px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* =========================================
+   CART BAR
+========================================= */
+
+.cart-bar {
+  width: max-content;
+  max-width: calc(100% - 24px);
+
+  gap: 12px;
+}
+
+.cart-count,
+.cart-total,
+.cart-checkout {
+  font-size: 14px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+  width: 100%;
+  padding: 25px 20px 45px;
+}
+
+.footer-copy {
+  width: 100%;
+  max-width: 100%;
+  margin: 20px auto 0;
+  padding-top: 20px;
+
+  font-size: 13px;
+}
+
+/* =========================================
+   TABLETS
+   577px - 991px
+========================================= */
+
+@media (max-width: 991px) {
+
+  #hero {
+    height: 85vh;
+    min-height: 550px;
+    max-height: 850px;
+  }
+
+  .brand-logo {
+    width: 85%;
+  }
+
+  .brand-script {
+    font-size: clamp(65px, 10vw, 95px);
+  }
+
+  .brand-serif {
+    font-size: clamp(55px, 9vw, 85px);
+  }
+
+  .matcha-decoration {
+    width: 130px;
+    right: -12%;
+  }
+
+  .ribbon-decoration {
+    width: 110px;
+    top: -45%;
+  }
+
+  .logo-pro-decoration {
+    width: 145px;
+    left: -15%;
+    top: -30%;
+  }
+
+  .menu {
+    padding: 50px 0 80px;
+  }
+
+  .races {
+    gap: 16px;
+  }
+
+  .tiltcard {
+    flex-basis: 320px;
+    width: 320px;
+  }
+}
+
+/* =========================================
+   MOBILE DEVICES
+   576px and below
+========================================= */
+
+@media (max-width: 576px) {
+
+  /* HERO */
+
+  #hero {
+    width: 100%;
+    height: 75svh;
+    min-height: 480px;
+    max-height: 700px;
+
+    background-size: 100% 100%;
+  }
+
+  #hero::before {
+    top: 5%;
+    bottom: 5%;
+    left: 4%;
+    right: 4%;
+  }
+
+  #hero .content {
+    height: 100%;
+  }
+
+  /* LOGO */
+
+  .brand-logo {
+    width: 90%;
+    gap: 5px;
+  }
+
+  .brand-script {
+    font-size: clamp(55px, 15vw, 78px);
+    line-height: 1.1;
+  }
+
+  .brand-serif {
+    font-size: clamp(43px, 12vw, 62px);
+    letter-spacing: 1px;
+    line-height: 1;
+  }
+
+  /* DECORATIONS */
+
+  .matcha-decoration {
+    width: clamp(85px, 25vw, 125px);
+    top: 15%;
+    right: -5%;
+  }
+
+  .ribbon-decoration {
+    width: clamp(70px, 20vw, 100px);
+    top: -45%;
+    left: 50%;
+  }
+
+  .logo-pro-decoration {
+    width: clamp(90px, 25vw, 125px);
+    top: -25%;
+    left: -5%;
+  }
+
+  /* INFINITE TEXT CAROUSEL */
+
+  .carousel {
+    width: 100%;
+  }
+
+  .group {
+    gap: 20px !important;
+    padding-right: 20px;
+  }
+
+  .title {
+    font-size: 13px;
+  }
+
+  /* MENU */
+
+  .menu {
+    min-height: 100svh;
+    height: auto;
+
+    padding: 35px 0 90px;
+
+    display: block;
+  }
+
+  .menu .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .races {
+    width: 100%;
+
+    gap: 14px;
+
+    padding: 20px 5px 30px;
+
+    overflow-x: auto;
+    overflow-y: visible;
+
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 5px;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tiltcard {
+    flex: 0 0 85vw;
+
+    width: 85vw;
+    max-width: 380px;
+
+    min-height: 205px;
+    height: auto;
+
+    margin: 8px 0;
+
+    scroll-snap-align: center;
+  }
+
+  .tiltcard .more {
+    min-height: 205px;
+    padding: 14px !important;
+  }
+
+  .tiltcard .img {
+    height: 125px;
+  }
+
+  .tiltcard .img img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .tiltcard h3 {
+    font-size: 17px !important;
+  }
+
+  .tiltcard p {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .tiltcard .btn {
+    width: 34px;
+    height: 34px;
+    font-size: 1.2rem;
+  }
+
+  /* FLOATING BUTTON */
+
+  .floating-btn {
+    right: 15px;
+    bottom: 15px;
+
+    padding: 11px 20px;
+
+    font-size: 13px;
+  }
+
+  /* CART */
+
+  .cart-bar {
+    bottom: 65px;
+
+    width: calc(100% - 24px);
+    max-width: 420px;
+
+    justify-content: space-between;
+
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  .cart-count {
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+
+  .cart-total {
+    font-size: 12px;
+  }
+
+  .cart-checkout {
+    margin-left: 0;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 20px 15px 35px;
+  }
+
+  .footer-copy {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+   375px and below
+========================================= */
+
+@media (max-width: 375px) {
+
+  #hero {
+    min-height: 440px;
+    height: 70svh;
+  }
+
+  .brand-script {
+    font-size: 54px;
+  }
+
+  .brand-serif {
+    font-size: 42px;
+    letter-spacing: 0;
+  }
+
+  .matcha-decoration {
+    width: 80px;
+    right: -3%;
+  }
+
+  .ribbon-decoration {
+    width: 70px;
+  }
+
+  .logo-pro-decoration {
+    width: 85px;
+  }
+
+  .tiltcard {
+    flex-basis: 88vw;
+  }
+
+  .tiltcard .more {
+    padding: 12px !important;
+  }
+
+  .tiltcard h3 {
+    font-size: 15px !important;
+  }
+
+  .tiltcard p {
+    font-size: 11px;
+  }
+
+  .floating-btn {
+    padding: 10px 16px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   LARGE DESKTOP
+   1200px and above
+========================================= */
+
+@media (min-width: 1200px) {
+
+  #hero {
+    height: 100vh;
+    min-height: 650px;
+  }
+
+  .brand-logo {
+    max-width: 750px;
+  }
+
+  .menu {
+    padding-top: 80px;
+    padding-bottom: 100px;
+  }
+
+  .races {
+    gap: 24px;
+  }
+
+  .tiltcard {
+    flex-basis: 345px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .group,
+  .rail_clip,
+  .rail_color,
+  .box,
+  .box_container {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
 }
